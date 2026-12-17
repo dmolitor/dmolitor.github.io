@@ -147,3 +147,25 @@ include-after-body:
 </details>
 
 ## Works in Progress
+
+<b>Anytime-Valid Inference in Practice: A Guide and Reanalysis of Over 100 Political Science Experiments</b>.<br>Daniel Molitor, Ian Lundberg, Samantha Gold.
+<details>
+  <summary>
+    Abstract
+    <!-- <a
+      href="https://github.com/dmolitor/anytime-valid-conjoint"
+      style="margin-left: 1em; text-decoration: none; font-weight: 600;"
+    >
+      &#x1F517; Replication package
+    </a> -->
+  </summary>
+
+  <p class="dynamic-text" style="background-color: #f0f0f0; padding: 1em;">
+    We provide an overview of anytime-valid inference and emphasize its application
+    in common social science experimental settings. We reanalyze a large corpus of
+    political science experiments and demonstrate that anytime-valid inference
+    can yield substantial sample savings relative to fixed-sample designs. We also
+    demonstrate additional benefits of anytime-valid inference such as multiple
+    testing corrections with improved statistical power.
+  </p>
+</details>

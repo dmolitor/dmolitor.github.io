@@ -33,6 +33,7 @@ inference methods. I love open source software and enjoy building tools and lear
 
 |    |                 |
 |----|-----------------|
+| November 2026 | Presented my work on <a href="https://arxiv.org/abs/2606.17515" style="text-decoration: none;">Anytime-valid Optimal Policy Identification</a> at <a href="https://ide.mit.edu/events/2026-conference-on-digital-experimentation-mit-codemit/" style="text-decoration: none;">CODE@MIT</a> |
 | October 2026 | <a href="https://arxiv.org/abs/2610.28979" style="text-decoration: none;">Anytime-Valid Inference in Conjoint Experiments</a> with Jennah Gosciak and Michael Lindon is out as a pre-print! |
 | June 2026 | New paper on <a href="https://arxiv.org/abs/2606.17515" style="text-decoration: none;">Anytime-valid Optimal Policy Identification</a> out as a pre-print. |
 | May 2026 | I'm working as a Quant UX Research Intern at Google this summer! |
